@@ -66,7 +66,7 @@ It also includes a custom evaluation framework using Precision, Recall, and F1-s
 
 ```bash id="ragrun"
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run final app.py
 ```
 
 ---
